@@ -55,7 +55,7 @@ const CORE_STAKE = 400_000_000n; // 0.40 SOL base ticket
 const CORE_STAKE_MID = 480_000_000n; // 0.48 SOL, 22+ buyers
 const CORE_STAKE_BIG = 560_000_000n; // 0.56 SOL, 26+ buyers
 const CORE_MIN_BUY = 60_000_000n;
-const CORE_TP = 0.35;
+const CORE_TP = 0.33; // graded sweep 2026-12-13: 0.31/0.33/0.35/0.40/0.50 -> 0.33 best; >=0.40 lets winners round-trip into dumps
 const CORE_SL = -0.2;
 const CORE_TRAIL_ARM = 0.2;
 const CORE_TRAIL_GIVEBACK = 0.15;

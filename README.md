@@ -24,7 +24,9 @@ re-entry, at most 38 attempts in the whole window.
   reserves, and the creator has not sold. Stake scales with crowd size
   (0.40–0.56 SOL, usually bound first by the harness cap of 1% of real
   reserves). Exits are disciplined rather than greedy: take profit at
-  +35%, stop at −20%, a trailing give-back once up +20%, a 1400-slot time
+  +33% (a graded sweep on 2026-12-13 found +33% beat +31/+35%, and +40%
+  or more let winners round-trip into dumps), stop at −20%, a trailing
+  give-back once up +20%, a 1400-slot time
   stop, a staleness exit when the crowd leaves, and an immediate exit if
   the creator dumps.
 - **Filler book (guardrail insurance only).** The guardrail needs a round
