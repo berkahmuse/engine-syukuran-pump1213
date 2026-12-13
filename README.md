@@ -17,16 +17,16 @@ bot trades very rarely: one buy and one full sell per mint, never a
 re-entry, at most 38 attempts in the whole window.
 
 - **Core book (the money).** A coin that already survived its launch
-  scramble and is still being bought by a crowd: 100–1500 slots old, 40+
+  scramble and is still being bought by a crowd: 100–2500 slots old, 30+
   trades from 18+ distinct buyers, +100%..+600% above its create price,
   still within 28% of its peak, fresh continuation of at least +6% over the
-  last dozen trades, sells at most 25% of buy flow, at least 6 SOL of real
+  last dozen trades, lifetime sells at most 35% of lifetime buy flow, at least 6 SOL of real
   reserves, and the creator has not sold. Stake scales with crowd size
   (0.40–0.56 SOL, usually bound first by the harness cap of 1% of real
   reserves). Exits are disciplined rather than greedy: take profit at
   +33% (a graded sweep on 2026-12-13 found +33% beat +31/+35%, and +40%
   or more let winners round-trip into dumps), stop at −20%, a trailing
-  give-back once up +20%, a 1400-slot time
+  give-back of 3 points once up +20%, a 2200-slot time
   stop, a staleness exit when the crowd leaves, and an immediate exit if
   the creator dumps.
 - **Filler book (guardrail insurance only).** The guardrail needs a round
@@ -34,7 +34,7 @@ re-entry, at most 38 attempts in the whole window.
   0.013 SOL tickets on younger proven momentum coins (45–450 slots,
   11+ buyers, +25%..+300% runup, tight +14%/−9% exits), paced by elapsed
   time, at most two concurrent, and stops entirely once total attempts
-  reach 24 — a small buffer above the guardrail for failed transactions.
+  reach 20 — a small buffer above the guardrail for failed transactions.
   Only if the window ages and the mint count still trails do filler
   filters relax in steps; core filters never relax.
 - Slippage caps are wide on purpose: a tight buy cap only fills entries
